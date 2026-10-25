@@ -4,6 +4,8 @@
 
 [介绍站点](https://tab16360.github.io/flowcat/windows/) · [下载安装包](https://github.com/tab16360/flowcat-windows/releases/latest/download/FlowCat-Windows-x64-Setup.exe) · [更新记录](CHANGELOG.md) · [macOS 版](https://github.com/tab16360/flowcat)
 
+关注作者 [@ai_funs](https://x.com/ai_funs)，获取流量喵更新与 AI 工具实践。
+
 ![流量喵 Windows 磁盘面板示意，使用示例数据](docs/assets/panel.svg)
 
 ## 使用
