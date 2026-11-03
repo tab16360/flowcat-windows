@@ -1,0 +1,1475 @@
+{
+ "snapshot": {
+  "ok": true,
+  "paused": false,
+  "identifyNetworks": true,
+  "error": 0,
+  "lost": 0,
+  "saved": true,
+  "network": "Home Wi-Fi",
+  "networks": [
+   "Home Wi-Fi",
+   "Office 5G",
+   "Cafe Guest"
+  ],
+  "rates": {
+   "down": 2480000,
+   "up": 312000,
+   "read": 1850000,
+   "write": 4200000
+  },
+  "alertsEnabled": true,
+  "alerts": [],
+  "rows": [
+   {
+    "key": "c:\\program files\\google\\chrome\\application\\chrome.exe",
+    "name": "chrome.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 3120000000,
+     "up": 410000000,
+     "read": 620000000,
+     "write": 1900000000
+    }
+   },
+   {
+    "key": "c:\\users\\me\\appdata\\local\\programs\\microsoft vs code\\code.exe",
+    "name": "Code.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 860000000,
+     "up": 120000000,
+     "read": 1400000000,
+     "write": 3800000000
+    }
+   },
+   {
+    "key": "c:\\users\\me\\appdata\\local\\anthropicclaude\\claude.exe",
+    "name": "claude.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 640000000,
+     "up": 210000000,
+     "read": 310000000,
+     "write": 2600000000
+    }
+   },
+   {
+    "key": "c:\\program files\\nodejs\\node.exe",
+    "name": "node.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 380000000,
+     "up": 50000000,
+     "read": 2200000000,
+     "write": 6400000000
+    }
+   },
+   {
+    "key": "c:\\program files\\microsoft onedrive\\onedrive.exe",
+    "name": "OneDrive.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 290000000,
+     "up": 1180000000,
+     "read": 900000000,
+     "write": 1100000000
+    }
+   },
+   {
+    "key": "c:\\program files\\windowsapps\\microsoft.windowsterminal\\windowsterminal.exe",
+    "name": "WindowsTerminal.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 20000000,
+     "up": 4000000,
+     "read": 50000000,
+     "write": 210000000
+    }
+   },
+   {
+    "key": "c:\\program files\\git\\mingw64\\bin\\git.exe",
+    "name": "git.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 210000000,
+     "up": 30000000,
+     "read": 440000000,
+     "write": 870000000
+    }
+   },
+   {
+    "key": "c:\\program files (x86)\\microsoft\\edgewebview\\application\\msedgewebview2.exe",
+    "name": "msedgewebview2.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 170000000,
+     "up": 20000000,
+     "read": 120000000,
+     "write": 330000000
+    }
+   },
+   {
+    "key": "c:\\program files\\clash verge\\verge-mihomo.exe",
+    "name": "verge-mihomo.exe",
+    "proxy": true,
+    "bytes": {
+     "down": 4600000000,
+     "up": 710000000,
+     "read": 10000000,
+     "write": 20000000
+    }
+   },
+   {
+    "key": "c:\\windows\\system32\\svchost.exe",
+    "name": "svchost.exe",
+    "proxy": false,
+    "bytes": {
+     "down": 90000000,
+     "up": 30000000,
+     "read": 600000000,
+     "write": 1300000000
+    }
+   },
+   {
+    "key": "disk:unattributed",
+    "name": "系统 / 未归属",
+    "proxy": false,
+    "bytes": {
+     "down": 0,
+     "up": 0,
+     "read": 400000000,
+     "write": 2100000000
+    }
+   }
+  ],
+  "physical": {
+   "down": 10380000000,
+   "up": 2710000000,
+   "read": 0,
+   "write": 0
+  },
+  "estimate": {
+   "down": 8510000000,
+   "up": 2300000000,
+   "read": 0,
+   "write": 0
+  },
+  "hasEstimate": true,
+  "trend": [
+   {
+    "label": "00:00",
+    "down": 85000000,
+    "up": 13600000,
+    "read": 50400000,
+    "write": 112000000,
+    "estDown": 69700000,
+    "estUp": 11560000,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "01:00",
+    "down": 106457510,
+    "up": 17033201,
+    "read": 39851982,
+    "write": 88559962,
+    "estDown": 87295158,
+    "estUp": 14478220,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "02:00",
+    "down": 108187084,
+    "up": 17309933,
+    "read": 23660801,
+    "write": 52579559,
+    "estDown": 88713408,
+    "estUp": 14713443,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "03:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "04:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "05:00",
+    "down": 60547430,
+    "up": 9687588,
+    "read": 50062861,
+    "write": 111250804,
+    "estDown": 49648892,
+    "estUp": 8234449,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "06:00",
+    "down": 77874904,
+    "up": 12459984,
+    "read": 36776957,
+    "write": 81726573,
+    "estDown": 63857421,
+    "estUp": 10590986,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "07:00",
+    "down": 424969072,
+    "up": 67995051,
+    "read": 114558145,
+    "write": 254573657,
+    "estDown": 348474639,
+    "estUp": 57795793,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "08:00",
+    "down": 460366653,
+    "up": 73658664,
+    "read": 143099361,
+    "write": 317998581,
+    "estDown": 377500655,
+    "estUp": 62609864,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "09:00",
+    "down": 1056217412,
+    "up": 168994785,
+    "read": 637388258,
+    "write": 1416418352,
+    "estDown": 866098277,
+    "estUp": 143645567,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "10:00",
+    "down": 786586046,
+    "up": 125853767,
+    "read": 690007972,
+    "write": 1533351051,
+    "estDown": 645000557,
+    "estUp": 106975701,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "11:00",
+    "down": 658002761,
+    "up": 105280441,
+    "read": 473421826,
+    "write": 1052048503,
+    "estDown": 539562264,
+    "estUp": 89488374,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "12:00",
+    "down": 788686437,
+    "up": 126189829,
+    "read": 304929030,
+    "write": 677620068,
+    "estDown": 646722878,
+    "estUp": 107261354,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "13:00",
+    "down": 399747789,
+    "up": 63959646,
+    "read": 157211101,
+    "write": 349358004,
+    "estDown": 327793186,
+    "estUp": 54365699,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "14:00",
+    "down": 1219351274,
+    "up": 195096203,
+    "read": 667511374,
+    "write": 1483358611,
+    "estDown": 999868044,
+    "estUp": 165831772,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "15:00",
+    "down": 1123381170,
+    "up": 179740987,
+    "read": 667402531,
+    "write": 1483116736,
+    "estDown": 921172559,
+    "estUp": 152779838,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "16:00",
+    "down": 858811264,
+    "up": 137409802,
+    "read": 431204851,
+    "write": 958233003,
+    "estDown": 704225236,
+    "estUp": 116798331,
+    "net": true,
+    "est": true,
+    "disk": true
+   },
+   {
+    "label": "17:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "18:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "19:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "20:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "21:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "22:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   },
+   {
+    "label": "23:00",
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0,
+    "estDown": 0,
+    "estUp": 0,
+    "net": false,
+    "est": false,
+    "disk": false
+   }
+  ],
+  "health": [
+   {
+    "name": "磁盘 0 · Samsung SSD 990 PRO 1TB",
+    "bus": "NVMe",
+    "status": "无关键警告",
+    "temperature": "41 °C",
+    "wear": "3 %",
+    "read": "18.4 TB",
+    "write": "21.7 TB",
+    "hours": "2140 小时",
+    "errors": "0"
+   },
+   {
+    "name": "磁盘 1 · Portable SSD T7",
+    "bus": "USB",
+    "status": "未提供",
+    "temperature": "未提供",
+    "wear": "未提供",
+    "read": "未提供",
+    "write": "未提供",
+    "hours": "未提供",
+    "errors": "未提供"
+   }
+  ]
+ },
+ "pages": {
+  "network": {
+   "trend": [
+    {
+     "label": "00:00",
+     "down": 85000000,
+     "up": 13600000,
+     "read": 50400000,
+     "write": 112000000,
+     "estDown": 69700000,
+     "estUp": 11560000,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "01:00",
+     "down": 106457510,
+     "up": 17033201,
+     "read": 39851982,
+     "write": 88559962,
+     "estDown": 87295158,
+     "estUp": 14478220,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "02:00",
+     "down": 108187084,
+     "up": 17309933,
+     "read": 23660801,
+     "write": 52579559,
+     "estDown": 88713408,
+     "estUp": 14713443,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "03:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "04:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "05:00",
+     "down": 60547430,
+     "up": 9687588,
+     "read": 50062861,
+     "write": 111250804,
+     "estDown": 49648892,
+     "estUp": 8234449,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "06:00",
+     "down": 77874904,
+     "up": 12459984,
+     "read": 36776957,
+     "write": 81726573,
+     "estDown": 63857421,
+     "estUp": 10590986,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "07:00",
+     "down": 424969072,
+     "up": 67995051,
+     "read": 114558145,
+     "write": 254573657,
+     "estDown": 348474639,
+     "estUp": 57795793,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "08:00",
+     "down": 460366653,
+     "up": 73658664,
+     "read": 143099361,
+     "write": 317998581,
+     "estDown": 377500655,
+     "estUp": 62609864,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "09:00",
+     "down": 1056217412,
+     "up": 168994785,
+     "read": 637388258,
+     "write": 1416418352,
+     "estDown": 866098277,
+     "estUp": 143645567,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "10:00",
+     "down": 786586046,
+     "up": 125853767,
+     "read": 690007972,
+     "write": 1533351051,
+     "estDown": 645000557,
+     "estUp": 106975701,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "11:00",
+     "down": 658002761,
+     "up": 105280441,
+     "read": 473421826,
+     "write": 1052048503,
+     "estDown": 539562264,
+     "estUp": 89488374,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "12:00",
+     "down": 788686437,
+     "up": 126189829,
+     "read": 304929030,
+     "write": 677620068,
+     "estDown": 646722878,
+     "estUp": 107261354,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "13:00",
+     "down": 399747789,
+     "up": 63959646,
+     "read": 157211101,
+     "write": 349358004,
+     "estDown": 327793186,
+     "estUp": 54365699,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "14:00",
+     "down": 1219351274,
+     "up": 195096203,
+     "read": 667511374,
+     "write": 1483358611,
+     "estDown": 999868044,
+     "estUp": 165831772,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "15:00",
+     "down": 1123381170,
+     "up": 179740987,
+     "read": 667402531,
+     "write": 1483116736,
+     "estDown": 921172559,
+     "estUp": 152779838,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "16:00",
+     "down": 858811264,
+     "up": 137409802,
+     "read": 431204851,
+     "write": 958233003,
+     "estDown": 704225236,
+     "estUp": 116798331,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "17:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "18:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "19:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "20:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "21:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "22:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "23:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    }
+   ]
+  },
+  "disk": {
+   "trend": [
+    {
+     "label": "00:00",
+     "down": 85000000,
+     "up": 13600000,
+     "read": 50400000,
+     "write": 112000000,
+     "estDown": 69700000,
+     "estUp": 11560000,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "01:00",
+     "down": 106457510,
+     "up": 17033201,
+     "read": 39851982,
+     "write": 88559962,
+     "estDown": 87295158,
+     "estUp": 14478220,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "02:00",
+     "down": 108187084,
+     "up": 17309933,
+     "read": 23660801,
+     "write": 52579559,
+     "estDown": 88713408,
+     "estUp": 14713443,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "03:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "04:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "05:00",
+     "down": 60547430,
+     "up": 9687588,
+     "read": 50062861,
+     "write": 111250804,
+     "estDown": 49648892,
+     "estUp": 8234449,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "06:00",
+     "down": 77874904,
+     "up": 12459984,
+     "read": 36776957,
+     "write": 81726573,
+     "estDown": 63857421,
+     "estUp": 10590986,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "07:00",
+     "down": 424969072,
+     "up": 67995051,
+     "read": 114558145,
+     "write": 254573657,
+     "estDown": 348474639,
+     "estUp": 57795793,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "08:00",
+     "down": 460366653,
+     "up": 73658664,
+     "read": 143099361,
+     "write": 317998581,
+     "estDown": 377500655,
+     "estUp": 62609864,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "09:00",
+     "down": 1056217412,
+     "up": 168994785,
+     "read": 637388258,
+     "write": 1416418352,
+     "estDown": 866098277,
+     "estUp": 143645567,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "10:00",
+     "down": 786586046,
+     "up": 125853767,
+     "read": 690007972,
+     "write": 1533351051,
+     "estDown": 645000557,
+     "estUp": 106975701,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "11:00",
+     "down": 658002761,
+     "up": 105280441,
+     "read": 473421826,
+     "write": 1052048503,
+     "estDown": 539562264,
+     "estUp": 89488374,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "12:00",
+     "down": 788686437,
+     "up": 126189829,
+     "read": 304929030,
+     "write": 677620068,
+     "estDown": 646722878,
+     "estUp": 107261354,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "13:00",
+     "down": 399747789,
+     "up": 63959646,
+     "read": 157211101,
+     "write": 349358004,
+     "estDown": 327793186,
+     "estUp": 54365699,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "14:00",
+     "down": 1219351274,
+     "up": 195096203,
+     "read": 667511374,
+     "write": 1483358611,
+     "estDown": 999868044,
+     "estUp": 165831772,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "15:00",
+     "down": 1123381170,
+     "up": 179740987,
+     "read": 667402531,
+     "write": 1483116736,
+     "estDown": 921172559,
+     "estUp": 152779838,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "16:00",
+     "down": 858811264,
+     "up": 137409802,
+     "read": 431204851,
+     "write": 958233003,
+     "estDown": 704225236,
+     "estUp": 116798331,
+     "net": true,
+     "est": true,
+     "disk": true
+    },
+    {
+     "label": "17:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "18:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "19:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "20:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "21:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "22:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    },
+    {
+     "label": "23:00",
+     "down": 0,
+     "up": 0,
+     "read": 0,
+     "write": 0,
+     "estDown": 0,
+     "estUp": 0,
+     "net": false,
+     "est": false,
+     "disk": false
+    }
+   ],
+   "physical": {
+    "down": 0,
+    "up": 0,
+    "read": 0,
+    "write": 0
+   }
+  },
+  "health": {}
+ },
+ "alerts": {
+  "ok": true,
+  "now": 1793720400,
+  "error": "",
+  "preferences": {
+   "enabled": true,
+   "policy": {
+    "sustainedMBps": 1.0,
+    "hourlyGB": 2.0,
+    "dailyGB": 10.0
+   },
+   "overrides": {
+    "c:\\program files\\nodejs\\node.exe": {
+     "sustainedMBps": 5.0,
+     "hourlyGB": 5.0,
+     "dailyGB": 20.0
+    }
+   },
+   "ignored": [
+    "c:\\windows\\system32\\svchost.exe"
+   ],
+   "snoozedUntil": {}
+  },
+  "recent": [
+   {
+    "id": 4,
+    "date": 1793719920,
+    "key": "c:\\program files\\nodejs\\node.exe",
+    "name": "node.exe",
+    "kind": 0,
+    "bytes": 1620000000,
+    "seconds": 600.0
+   },
+   {
+    "id": 3,
+    "date": 1793716500,
+    "key": "c:\\users\\me\\appdata\\local\\programs\\microsoft vs code\\code.exe",
+    "name": "Code.exe",
+    "kind": 1,
+    "bytes": 2040000000,
+    "seconds": 3600.0
+   },
+   {
+    "id": 2,
+    "date": 1793690400,
+    "key": "c:\\program files\\nodejs\\node.exe",
+    "name": "node.exe",
+    "kind": 2,
+    "bytes": 10300000000,
+    "seconds": 0.0
+   },
+   {
+    "id": 1,
+    "date": 1793630400,
+    "key": "c:\\program files\\microsoft onedrive\\onedrive.exe",
+    "name": "OneDrive.exe",
+    "kind": 1,
+    "bytes": 2200000000,
+    "seconds": 3600.0
+   }
+  ],
+  "apps": [
+   {
+    "key": "c:\\program files\\nodejs\\node.exe",
+    "name": "node.exe",
+    "today": 6400000000
+   },
+   {
+    "key": "c:\\users\\me\\appdata\\local\\programs\\microsoft vs code\\code.exe",
+    "name": "Code.exe",
+    "today": 3800000000
+   },
+   {
+    "key": "c:\\users\\me\\appdata\\local\\anthropicclaude\\claude.exe",
+    "name": "claude.exe",
+    "today": 2600000000
+   },
+   {
+    "key": "c:\\program files\\google\\chrome\\application\\chrome.exe",
+    "name": "chrome.exe",
+    "today": 1900000000
+   },
+   {
+    "key": "c:\\windows\\system32\\svchost.exe",
+    "name": "svchost.exe",
+    "today": 1300000000
+   },
+   {
+    "key": "c:\\program files\\microsoft onedrive\\onedrive.exe",
+    "name": "OneDrive.exe",
+    "today": 1100000000
+   },
+   {
+    "key": "c:\\program files\\git\\mingw64\\bin\\git.exe",
+    "name": "git.exe",
+    "today": 870000000
+   },
+   {
+    "key": "c:\\program files (x86)\\microsoft\\edgewebview\\application\\msedgewebview2.exe",
+    "name": "msedgewebview2.exe",
+    "today": 330000000
+   },
+   {
+    "key": "c:\\program files\\windowsapps\\microsoft.windowsterminal\\windowsterminal.exe",
+    "name": "WindowsTerminal.exe",
+    "today": 210000000
+   },
+   {
+    "key": "c:\\program files\\clash verge\\verge-mihomo.exe",
+    "name": "verge-mihomo.exe",
+    "today": 20000000
+   }
+  ],
+  "minutes": [
+   {
+    "minute": 29895281,
+    "bytes": 6000000,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895282,
+    "bytes": 6490792,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895283,
+    "bytes": 6927554,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895284,
+    "bytes": 7262206,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895285,
+    "bytes": 7457906,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895286,
+    "bytes": 7493111,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895287,
+    "bytes": 7363946,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895288,
+    "bytes": 7084628,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895289,
+    "bytes": 6685908,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895290,
+    "bytes": 6211680,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895291,
+    "bytes": 5714148,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895292,
+    "bytes": 5248084,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895295,
+    "bytes": 4501567,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895296,
+    "bytes": 4561613,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895297,
+    "bytes": 4780005,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895298,
+    "bytes": 5132702,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895299,
+    "bytes": 5580876,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895300,
+    "bytes": 6075190,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895301,
+    "bytes": 6561226,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895302,
+    "bytes": 44241372,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895303,
+    "bytes": 46241220,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895304,
+    "bytes": 47333823,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895305,
+    "bytes": 47398903,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895306,
+    "bytes": 46429294,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895307,
+    "bytes": 44531736,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895308,
+    "bytes": 41915125,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895309,
+    "bytes": 38867513,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895310,
+    "bytes": 35724400,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895311,
+    "bytes": 32831799,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895312,
+    "bytes": 30508145,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895313,
+    "bytes": 29009240,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895314,
+    "bytes": 28500093,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895315,
+    "bytes": 29036753,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895316,
+    "bytes": 30560142,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895317,
+    "bytes": 32902557,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895318,
+    "bytes": 35806129,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895319,
+    "bytes": 38951215,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895320,
+    "bytes": 41991586,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895321,
+    "bytes": 44592539,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895322,
+    "bytes": 46467745,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895323,
+    "bytes": 47410769,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895324,
+    "bytes": 47317799,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895325,
+    "bytes": 46199068,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895326,
+    "bytes": 44177734,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895327,
+    "bytes": 41476317,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895328,
+    "bytes": 38392206,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895329,
+    "bytes": 35264918,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895330,
+    "bytes": 32438725,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895331,
+    "bytes": 30224751,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895332,
+    "bytes": 28866723,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895333,
+    "bytes": 4502233,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895334,
+    "bytes": 4611445,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895335,
+    "bytes": 4873519,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895336,
+    "bytes": 5259602,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895337,
+    "bytes": 5727192,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895338,
+    "bytes": 6224815,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895339,
+    "bytes": 6697689,
+    "seconds": 60.0
+   },
+   {
+    "minute": 29895340,
+    "bytes": 7093757,
+    "seconds": 60.0
+   }
+  ]
+ },
+ "alertKey": "c:\\program files\\nodejs\\node.exe",
+ "expand": "c:\\program files\\nodejs\\node.exe"
+}

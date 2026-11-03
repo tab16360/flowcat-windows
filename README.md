@@ -1,61 +1,64 @@
-# 流量喵 Windows
+# FlowCat for Windows
 
-一个原生 Windows 托盘工具，查看应用网络流量、进程磁盘读写和 NVMe 状态。C++20 / Win32 / Direct2D；数据保存在本机，无需账号。
+A native Windows tray app for per-app network traffic, per-process disk reads and writes, disk write alerts and NVMe health. C++20 / Win32 / Direct2D. Data stays on your PC; no account needed.
 
-[介绍站点](https://tab16360.github.io/flowcat/windows/) · [下载安装包](https://github.com/tab16360/flowcat-windows/releases/latest/download/FlowCat-Windows-x64-Setup.exe) · [更新记录](CHANGELOG.md) · [macOS 版](https://github.com/tab16360/flowcat)
+[Website](https://tab16360.github.io/flowcat/windows/) · [简体中文](README.zh-CN.md) · [Download installer](https://github.com/tab16360/flowcat-windows/releases/latest/download/FlowCat-Windows-x64-Setup.exe) · [Changelog](CHANGELOG.md) · [macOS version](https://github.com/tab16360/flowcat)
 
-关注作者 [@ai_funs](https://x.com/ai_funs)，获取流量喵更新与 AI 工具实践。
+Follow the author on X: [@ai_funs](https://x.com/ai_funs) for FlowCat updates and AI tooling notes.
 
-![流量喵 Windows 磁盘面板示意，使用示例数据](docs/assets/panel.svg)
+![FlowCat for Windows network tab with an hourly chart and app ranking, sample data](docs/assets/screens/panel-network-en.png)
 
-## 使用
+## Usage
 
-支持 Windows 10 22H2 / Windows 11 x64。下载安装器并允许管理员授权。安装后，左键点击托盘猫咪打开面板，右键暂停记录、打开设置，或选择“完全退出”停止采集。
+Supports Windows 10 22H2 / Windows 11 x64. Download the installer and approve the administrator prompt. After installing, left-click the cat in the tray to open the panel; right-click to pause recording, open Settings, or choose Quit Completely to stop collecting. The panel has three tabs — Network, Disk Activity and Disk Health — switchable with Ctrl+1/2/3; Ctrl+, opens Settings and Ctrl+F searches. The header has the write-alert bell, a ⋯ menu (Include LAN in Totals, Write Alerts, Export CSV, updates, Settings, pause) and pause/settings buttons; explanations sit behind ⓘ buttons.
 
-- **后台采集服务**：可设置开机自启。退出托盘后继续记录，日常界面以普通权限运行。“完全退出”会保存统计并停止服务，再次打开应用会恢复服务（保留原有暂停选择）；开启自启时，服务会在下次系统启动时启动。
-- **进程排行**：网络应用与代理分开展示，磁盘默认按写入排序；支持搜索、排序和每日 CSV 导出。
-- **历史范围**：网络支持今日、昨日、本月；磁盘支持今日、7 天、30 天和累计。
-- **按 Wi-Fi 查看**：按真实网络名称筛选，点击当前连接快速切换；无法识别时仍可查看全部网络。
-- **磁盘状态**：读取可用的 NVMe SMART 温度、耐久度已用、累计主机读写、通电时间和介质错误。
-- **显示缩放**：窗口、文字与控件统一跟随当前窗口 DPI，修复重启后布局错位；支持运行中 DPI 变化时重新布局。
-- **设置与更新**：开机自启同时控制登录托盘和后台采集，可随时关闭；也可设置 Wi-Fi 识别和每日更新检查；有新版本时可下载安装并重启。
+- **Background collector service**: can start at boot. It keeps recording after you quit the tray, and the everyday UI runs without elevation. Quit Completely saves statistics and stops the service; opening the app again restores the service (your pause choice is kept). With launch at startup on, the service starts with Windows.
+- **Process rankings**: network apps and proxies are listed separately; disk is sorted by writes by default. The value on the right follows the sort. Hover a row and click ⋯ (or right-click) to open its location, copy the path or open its write alert settings; click a disk row to show its path. Search, sort and daily CSV export are supported.
+- **History and trends**: network shows Today, Yesterday, 7 Days and Month; disk shows Today, 7 Days, 30 Days and All Time, and ‹ › plus a date picker step through single days. One day shows hourly bars, longer periods daily bars (at most 60 days); gray means no record. Hourly history starts with 0.3.0. Numbers use three significant digits.
+- **Per Wi-Fi view**: filter by real network name; the current connection is pinned at the top of the network menu. When names can't be identified you can still see All networks.
+- **Include LAN in totals**: on by default. When off, LAN traffic between a physical adapter's address and a private, link-local or multicast peer is subtracted from totals as an estimate, labelled “LAN excluded · estimate”. Rankings and live speed are unchanged.
+- **Disk write alerts**: sustained high writes, hourly and daily budgets per app, with per-app thresholds and On / Pause 1 hour / Mute. Rules run in the collector service, so they keep checking with the panel closed; new alerts appear as Windows notifications and in the alert window with a per-minute write chart for the last hour.
+- **Disk health**: reads available NVMe SMART temperature, endurance used, host reads/writes, power-on time and media errors; a disk picker appears when there is more than one disk.
+- **Display scaling**: windows, text and controls follow the window's DPI, including DPI changes while running.
+- **Language**: follows the Windows display language by default. Choose System default, English or 简体中文 in Settings; it applies immediately.
+- **Settings and updates**: launch at startup controls both the tray and the background collector and can be turned off at any time. Wi-Fi identification, LAN in totals, write alerts, daily update checks and language are configurable; when a new version is available you can download, install and relaunch.
 
-## 安装、升级与卸载
+## Install, upgrade and uninstall
 
-安装和升级需要一次 UAC 授权。更新器只接收本仓库的 Windows 安装包，并验证发布摘要、文件大小和版本。安装器会先停止旧服务、保留上一版程序，在新服务安装失败时尝试恢复旧版。统计数据库不随程序文件替换。
+Installing and upgrading need one UAC approval. The updater only accepts Windows installers from this repository and verifies the release digest, file size and version. The installer stops the old service first, keeps the previous binaries and tries to restore them if the new service fails to install. The statistics database is never replaced with the program files.
 
-在 Windows“已安装的应用”中卸载。卸载会停止并移除采集服务，清理登录启动项，**保留历史数据及其隐私设置**。历史目录为 `%ProgramData%\FlowCatWindows`，权限限制为系统、管理员及安装账户；普通托盘进程不能修改数据库。原 0.1 预览版历史在首次安装时复制迁移，原文件保留。
+Uninstall from Windows "Installed apps". Uninstalling stops and removes the collector service and the login entry, and **keeps your history and its privacy settings**. History lives in `%ProgramData%\FlowCatWindows`, restricted to SYSTEM, administrators and the installing account; the ordinary tray process cannot modify the database. History from the original 0.1 preview is copied on first install; the original files are kept.
 
-当前程序和安装包暂未进行 Authenticode 商业证书签名。
+The program and installer are not yet signed with a commercial Authenticode certificate.
 
-## 统计口径
+## How it counts
 
-网络使用 ETW 的 TCP/UDP、IPv4/IPv6 事件，忽略回环。物理网卡总量独立采样，应用与代理排行不可相加。网络流量当前包含互联网和局域网；Wi-Fi 筛选只作用于网络页。读取不到网络名称的时间段只计入“全部网络”，不建立“未分类”条目。
+Network uses ETW TCP/UDP events for IPv4/IPv6 and ignores loopback. Physical adapter totals are sampled independently, so app and proxy rankings do not add up. Totals include both internet and LAN unless you turn LAN off. The LAN-excluded estimate settles each 2-second interval once its late ETW events arrive and clamps download and upload at zero separately; protocol overhead and short connections may remain. The Wi-Fi filter only applies to the Network tab. Periods with no identifiable network name only count toward All networks; no "unclassified" entry is created.
 
-磁盘使用物理 Disk I/O 完成事件。缓存读取可能没有物理 I/O，延迟写入可能归属于系统；无法可靠归属的事件单列，不强行分给应用。不同可执行路径分别统计，尚未按父应用合并所有辅助进程。进程 I/O 不等于 NAND 实际写入，Windows 与 macOS 的磁盘统计口径也不同。
+Disk uses physical Disk I/O completion events. Cached reads may produce no physical I/O, and lazy writes may be attributed to System; events that can't be reliably attributed are listed separately instead of being forced onto an app. Different executable paths are counted separately, and helper processes are not yet merged into their parent app. Short-lived processes are resolved to their path when ETW first reports them. Process I/O is not NAND writes, and Windows and macOS count disk activity differently.
 
-磁盘指标缺失时显示“未提供”。耐久度已用可以超过 100%，不是剩余寿命预测；“无关键警告”只表示 SMART 关键警告位为空，不代表所有健康指标都正常。SATA/USB SMART 暂未适配。
+Missing disk metrics show as "Not reported". Endurance used can exceed 100% and is not a remaining-life prediction; "No critical warning" only means the SMART critical-warning bits are clear, not that every health metric is fine. SATA/USB SMART is not supported yet.
 
-只统计服务运行期间观察到的数据，安装前历史无法补算。内存聚合，每分钟保存，正常停止时再保存；异常断电可能丢失最近一分钟。多网卡/VPN、休眠与长时间运行仍需更多实机测试。
+Write alerts keep settings and the latest 40 alerts in `%ProgramData%\FlowCatWindows\alerts.json`; minute curves stay in the service's memory. Each app gets at most one alert per type per hour, and sampling gaps break the sustained rule instead of being filled in.
 
-## 开发
+Only data observed while the service runs is counted; history from before installation can't be reconstructed. Aggregation happens in memory, is saved every minute and on a normal stop; a sudden power loss can lose the last minute. Multiple adapters/VPN, sleep and long runs still need more real-device testing.
 
-安装 Visual Studio 2022 Build Tools 的 C++ 桌面工作负载（含 Windows SDK 和 CMake），然后运行：
+## Development
+
+Install the C++ desktop workload of Visual Studio 2022 Build Tools (with the Windows SDK and CMake), then run:
 
 ```powershell
 .\build.ps1
 ```
 
-安装 Inno Setup 6 后构建安装器：
+With Inno Setup 6 installed, build the installer:
 
 ```powershell
 .\package.ps1 -SkipBuild
 ```
 
-输出在 `dist/`。`FlowCat.exe` 是普通权限界面；`FlowCatService.exe` 是独立采集服务。它们通过仅限安装账户/管理员访问的本地命名管道通信，客户端核对服务 PID，IPC 不接受任意文件路径或执行命令。
+Output goes to `dist/`. `FlowCat.exe` is the unelevated UI; `FlowCatService.exe` is the separate collector service. They talk over a local named pipe restricted to the installing account and administrators; the client checks the service PID, and IPC accepts no arbitrary file paths or commands.
 
-SQLite 从 Windows 的 `winsqlite3.dll` 加载。JSON 使用随源码附带的 nlohmann/json 3.12.0（MIT）；其许可证见 `vendor/`。核心、持久化和更新检查由构建脚本运行，实机记录见 [VALIDATION.md](VALIDATION.md)。
+SQLite is loaded from Windows' `winsqlite3.dll`. JSON uses the bundled nlohmann/json 3.12.0 (MIT); its license is in `vendor/`. Core, persistence, alert and update checks run from the build script; `tests/alerts-integration.ps1` exercises alerts, trends and the LAN estimate against the installed service. `FlowCatPanelPreview.exe` renders every tab and the alert window from `tests/preview-sample.json`; the site screenshots come from it. Real-device records are in [VALIDATION.md](VALIDATION.md).
 
-MIT 开源。
-
-自动构建配置模板位于 `ci-preview.yml`，尚未写入 GitHub Actions 工作流目录；启用时需使用具备 workflow 权限的凭据。当前安装包由 Surface 实机构建和验证。
+Licensed under the Apache License 2.0 (0.2.x and earlier were MIT). See [LICENSE](LICENSE) and [NOTICE](NOTICE).

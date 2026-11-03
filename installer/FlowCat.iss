@@ -1,4 +1,4 @@
-#define AppVersion "0.2.3"
+#define AppVersion "0.3.0"
 #ifndef ServiceBinary
 #define ServiceBinary "..\build\Release\FlowCatService.exe"
 #endif
@@ -7,14 +7,15 @@
 #endif
 [Setup]
 AppId={{31C8B769-174A-4135-92C9-489796E1D82B}
-AppName=流量喵 Windows
+AppName={cm:AppTitle}
 AppVersion={#AppVersion}
 AppPublisher=FlowCat
 AppPublisherURL=https://github.com/tab16360/flowcat-windows
 AppSupportURL=https://github.com/tab16360/flowcat-windows/issues
 DefaultDirName={autopf}\FlowCat Windows
-DefaultGroupName=流量喵 Windows
+DefaultGroupName={cm:AppTitle}
 DisableProgramGroupPage=yes
+UsePreviousGroup=no
 PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
@@ -28,25 +29,38 @@ SetupIconFile=..\assets\FlowCat.ico
 UninstallDisplayIcon={app}\FlowCat.exe
 VersionInfoVersion={#AppVersion}.0
 VersionInfoProductName=FlowCat Windows
+VersionInfoDescription=FlowCat for Windows Setup
 CloseApplications=yes
 RestartApplications=no
 SetupLogging=yes
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
+Name: "chinesesimplified"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
+[CustomMessages]
+english.AppTitle=FlowCat for Windows
+chinesesimplified.AppTitle=流量喵 Windows
+english.LaunchApp=Launch FlowCat
+chinesesimplified.LaunchApp=启动流量喵
 [Files]
 Source: "..\build\Release\FlowCat.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#ServiceBinary}"; DestDir: "{app}"; DestName: "FlowCatService.exe"; Flags: ignoreversion
 Source: "..\README.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\NOTICE"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\vendor\json-LICENSE.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 [Icons]
-Name: "{group}\流量喵 Windows"; Filename: "{app}\FlowCat.exe"
-Name: "{autodesktop}\流量喵 Windows"; Filename: "{app}\FlowCat.exe"; Tasks: desktopicon
+Name: "{group}\{cm:AppTitle}"; Filename: "{app}\FlowCat.exe"
+Name: "{autodesktop}\{cm:AppTitle}"; Filename: "{app}\FlowCat.exe"; Tasks: desktopicon
 [Tasks]
-Name: "desktopicon"; Description: "Create a desktop shortcut"; Flags: unchecked
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 [Run]
-Filename: "{app}\FlowCat.exe"; Description: "Launch FlowCat"; Flags: nowait postinstall runasoriginaluser; Check: NotSilent
+Filename: "{app}\FlowCat.exe"; Description: "{cm:LaunchApp}"; Flags: nowait postinstall runasoriginaluser; Check: NotSilent
 Filename: "{app}\FlowCat.exe"; Flags: nowait runasoriginaluser; Check: UpdateInstall
+; 0.2.x always created Chinese-named shortcuts; remove them so English installs do not keep duplicates.
+[InstallDelete]
+Type: files; Name: "{autoprograms}\流量喵 Windows\流量喵 Windows.lnk"
+Type: dirifempty; Name: "{autoprograms}\流量喵 Windows"
+Type: files; Name: "{autodesktop}\流量喵 Windows.lnk"
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}\backup"
 [Code]

@@ -13,5 +13,7 @@ if($LASTEXITCODE){exit $LASTEXITCODE}
 if($LASTEXITCODE){exit $LASTEXITCODE}
 & "$PSScriptRoot\build\$Configuration\FlowCatStoreTests.exe"
 if($LASTEXITCODE){exit $LASTEXITCODE}
+& "$PSScriptRoot\build\$Configuration\FlowCatAlertTests.exe"
+if($LASTEXITCODE){exit $LASTEXITCODE}
 & "$PSScriptRoot\build\$Configuration\FlowCatUpdateTests.exe"
 exit $LASTEXITCODE

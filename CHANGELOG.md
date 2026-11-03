@@ -1,5 +1,29 @@
 # 更新记录
 
+## 0.3.0
+
+Synced with FlowCat for Mac 1.6–1.7. English is now the base language; Simplified Chinese stays built in and can be chosen in Settings (System default / English / 简体中文), applying immediately, including dates, CSV headers, notifications and the installer. Licensed under the Apache License 2.0 (previously MIT).
+
+- Disk write alerts: sustained high writes, hourly and daily budgets, per-app thresholds and On / Pause 1 hour / Mute. Rules run in the collector service; new alerts become Windows notifications. A separate window shows rules, per-app settings, a per-minute write chart for the last hour and the latest 40 alerts. Open it from the header bell, the ⋯ menu, a row's ⋯ menu, Settings or the tray.
+- Panel: Network, Disk Activity and Disk Health tabs (Ctrl+1/2/3, Ctrl+, for Settings, Ctrl+F to search); hourly bars for one day and daily bars for longer periods; network gains 7 Days; disk can step through single days with ‹ › and a date picker; the current Wi-Fi is pinned in the network menu; the disk picker only appears with more than one disk.
+- Include LAN in Totals (⋯ menu, tray menu and Settings): when off, LAN traffic on physical adapter addresses is subtracted as an estimate, aligned to each 2-second interval by ETW timestamp.
+- Rankings show the sorted value, highlight the hovered row with a ⋯ menu (Show in File Explorer, Copy Path, Write Alert Settings) and expand disk rows to their path. Explanations moved behind ⓘ buttons; a banner shows while recording is paused; numbers use three significant digits.
+- Short-lived processes are resolved to their executable path when ETW first reports them instead of being counted by PID.
+- Installer and Start menu names follow the setup language (FlowCat for Windows / 流量喵 Windows); the service is now named FlowCat Collector.
+- Hourly buckets and the LAN estimate use new additive tables; existing history and settings stay compatible.
+
+## 0.3.0（中文）
+
+与 macOS 版 1.6–1.7 对齐。英文成为基础语言，简体中文保留，可在设置中选择“跟随系统 / English / 简体中文”并立即生效，日期、CSV 表头、通知与安装器同步切换。开源许可由 MIT 改为 Apache License 2.0。
+
+- 磁盘写入提醒：持续高写入、小时预算、每日预算，支持单应用独立阈值与“正常 / 暂停 1 小时 / 不再提醒”。规则在采集服务中运行，新提醒以 Windows 通知显示。独立窗口展示规则、单应用设置、最近一小时每分钟写入曲线与最近 40 条提醒，可从顶部铃铛、“⋯”菜单、排行行菜单、设置或托盘进入。
+- 面板：网络、磁盘读写、磁盘健康三个标签（Ctrl+1／2／3，Ctrl+, 打开设置，Ctrl+F 搜索）；单日按小时、多日按天显示柱状图；网络新增“7 天”；磁盘可用 ‹ › 和日期选择逐日查看；当前 Wi-Fi 并入网络菜单置顶；只有一块磁盘时不显示切换。
+- 总量包含局域网（“⋯”菜单、托盘菜单与设置）：关闭后按 ETW 时间戳对齐每 2 秒区间，扣除物理网卡地址上的局域网流量（估算）。
+- 排行右侧数字随排序变化；悬停高亮并出现“⋯”菜单（打开位置、复制路径、写入提醒设置），磁盘行点击展开路径。说明收进 ⓘ；暂停时顶部显示横幅；数字统一为三位有效数字。
+- 短时进程在 ETW 首次报告时即解析可执行路径，不再按 PID 单列。
+- 安装器与开始菜单名称随安装语言显示（FlowCat for Windows / 流量喵 Windows）；服务名改为 FlowCat Collector。
+- 小时数据与局域网估算使用新增数据表；原有历史与设置保持兼容。
+
 ## 0.2.3
 
 修复重启或显示缩放改变后，标题、卡片与原生控件错位和遮挡。绘制使用窗口实际 DPI，控件、字体、行高、图标和窗口尺寸统一缩放；补齐 WM_DPICHANGED 重排与资源重建。统计历史和服务设置保持兼容。

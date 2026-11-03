@@ -17,9 +17,11 @@ Start-Sleep 3
 $before=Snap
 Stop-Service FlowCatCollector
 $hash=(Get-FileHash $db -Algorithm SHA256).Hash
+$alerts=Join-Path $env:ProgramData 'FlowCatWindows\alerts.json';$alertHash=if(Test-Path $alerts){(Get-FileHash $alerts -Algorithm SHA256).Hash}else{$null}
 $p=Start-Process (Join-Path $app 'unins000.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
 Check ($p.ExitCode -eq 0 -and -not (Get-Service FlowCatCollector -ErrorAction SilentlyContinue)) 'uninstall removes the service'
 Check ((Test-Path $db) -and (Get-FileHash $db -Algorithm SHA256).Hash -eq $hash) 'uninstall retains database byte-for-byte'
+if($alertHash){Check ((Get-FileHash $alerts -Algorithm SHA256).Hash -eq $alertHash) 'uninstall retains write alert settings and history'}
 $runKey=[Microsoft.Win32.Registry]::CurrentUser.OpenSubKey('Software\Microsoft\Windows\CurrentVersion\Run');$run=$null;if($runKey){$run=$runKey.GetValue('FlowCatWindows',$null);$runKey.Dispose()}
 Check (-not $run) 'uninstall removes the login startup entry'
 RunSetup

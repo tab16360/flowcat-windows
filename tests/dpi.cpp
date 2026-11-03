@@ -31,7 +31,7 @@ int WINAPI wWinMain(HINSTANCE,HINSTANCE,LPWSTR,int){
  for(size_t index=0;index<monitors.size();++index){
   auto work=monitors[index];SetWindowPos(window,HWND_TOPMOST,work.left+8,work.top+8,0,0,SWP_NOSIZE|SWP_SHOWWINDOW);Sleep(250);
   UINT dpi=GetDpiForWindow(window);auto px=[dpi](int dip){return MulDiv(dip,dpi,96);};
-  int width=px(520),height=std::min(px(740),static_cast<int>(work.bottom-work.top)-16);
+  int width=px(520),height=std::min(px(800),static_cast<int>(work.bottom-work.top)-16);
   SetWindowPos(window,HWND_TOPMOST,work.left+8,work.top+8,width,height,SWP_SHOWWINDOW);Sleep(300);
   for(int page=0;page<4;++page){
    SendMessageW(window,WM_COMMAND,page==3?110:101+page,0);
@@ -40,8 +40,8 @@ int WINAPI wWinMain(HINSTANCE,HINSTANCE,LPWSTR,int){
    RECT client{};GetClientRect(window,&client);
    auto nav=clientRect(window,GetDlgItem(window,101));auto search=clientRect(window,GetDlgItem(window,107));auto list=clientRect(window,GetDlgItem(window,109));auto footer=clientRect(window,GetDlgItem(window,108));
    LOGFONTW font{};GetObjectW(reinterpret_cast<HFONT>(SendMessageW(GetDlgItem(window,101),WM_GETFONT,0,0)),sizeof(font),&font);
-   bool navFits=std::abs(nav.left-px(20))<=1&&std::abs(nav.top-px(66))<=1&&std::abs((nav.right-nav.left)-px(110))<=1;
-   bool contentFits=page>=2||(std::abs(search.top-px(382))<=1&&std::abs(list.top-px(428))<=1&&search.bottom<list.top&&list.bottom<footer.top&&footer.bottom<=client.bottom);
+   bool navFits=std::abs(nav.left-px(20))<=1&&std::abs(nav.top-px(66))<=1&&std::abs((nav.right-nav.left)-px(100))<=1;
+   bool contentFits=page>=2||(std::abs(search.top-px(408))<=1&&std::abs(list.top-px(446))<=1&&search.bottom<list.top&&list.bottom<footer.top&&footer.bottom<=client.bottom);
    bool fontFits=std::abs(-font.lfHeight-px(14))<=1;
    bool pass=navFits&&contentFits&&fontFits;good=good&&pass;
    if(!first)report<<",";first=false;
